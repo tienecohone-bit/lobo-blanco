@@ -1,5 +1,24 @@
 [
   {
+    "tipo": "confirmada",
+    "seccion": "Multimedia",
+    "titulo": "No aprendemos",
+    "resumen": "Nuevo vídeo en el TikTok de LOBO BLANCO: «No aprendemos». Pulsa el botón para verlo.",
+    "enlace": "https://vm.tiktok.com/ZGd4LyVnR/",
+    "fecha": "29/11/2026",
+    "fuente": "TikTok @lobo1610",
+    "fija": true
+  },
+  {
+    "tipo": "opinion",
+    "seccion": "Real Madrid",
+    "titulo": "Mourinho predica meritocracia y practica favoritismo: el caso Vinícius",
+    "resumen": "Mourinho dice que nadie es intocable, pero mantuvo a Vinícius en el once ante el Alavés (1-2) pese a su rendimiento y a los cambios que sí funcionaron.",
+    "texto": "José Mourinho ha dicho que en este Real Madrid nadie tiene el puesto garantizado. Según se informó, aseguró que ni Mbappé, ni Bellingham, ni Vinícius tienen plaza asegurada en el once, y avisó de que no hay intocables ni un once fijo. El sábado, ante el Alavés, comprobamos cuánto vale esa frase.\nLOS NÚMEROS NO SALEN\nSegún la prensa, Mourinho ha cerrado cualquier debate con alineaciones y minutos, incluso cuando el rendimiento no acompaña. En los siete primeros partidos Vinícius jugó 598 de 630 minutos posibles, el 94,92 %, con un gol y tres asistencias. La temporada pasada, con menos minutos (437), había hecho tres goles y tres asistencias. Más minutos, menos producción.\nEl balance global es peor: 882 minutos de competición para un único tanto. Compárese con Diomandé: 892 minutos, cuatro goles y cuatro asistencias, frente al gol y las tres asistencias de Vinícius. Diomandé ha producido más que él en prácticamente los mismos minutos, y aun así sigue empezando como suplente. Ante el AEK, Vinícius firmó cero goles, cero asistencias y ningún regate completado.\nNada de esto frenó el proyecto. El club le renovó en agosto de 2026 hasta junio de 2032, y Mourinho quiere construir el nuevo Madrid con Vinícius en un lugar central. Eso es apostar por un jugador, no gestionar una plantilla por méritos.\nLA NOCHE DEL ALAVÉS: UN MANUAL DE CÓMO NO HACERLO\nMourinho mantuvo a Vinícius en el once. La crónica lo deja claro: ni él ni Brahim dieron lo que se esperaba, y Mbappé y Vinícius estuvieron desaparecidos. Nuestras notas lo reflejan: Vinícius, 3,5, la peor del equipo. Güler, 6,5, fue el segundo mejor titular después de Cucurella.\nVeamos qué hizo el técnico con los cambios. Al descanso, con el equipo por detrás, Brahim y Tchouaméni salieron para dar entrada a Diomandé y Bernardo Silva. Dos notas de 4,5 fuera. Hasta ahí, coherente.\nEn el minuto 60, Mourinho sacó a Güler para meter a Espí, y justo después llegó el 0-2. Sacó a uno de los pocos que generaba algo y dejó dentro al peor.\nHubo cierta sorpresa porque el sustituido fue Güler, cuando la afición ya estaba de uñas con Vinícius. Todo el estadio lo vio. Todos menos el banquillo.\nLos tres cambios fueron Bernardo (nuestra nota: 8), Diomandé (7) y Espí (7,5). Los tres suplentes superaron la nota de los titulares a los que sustituyeron. Y Vinícius, con un 3,5, no salió. El público descargó su enfado con varios jugadores, entre ellos Vinícius. Es lo que pasa cuando se sostiene a alguien contra la evidencia: la grada se lo hace pagar.\nEL PROBLEMA ES EL MENSAJE\nMourinho colocó a Vinícius en la banda derecha para buscar la cabeza del delantero y mandó a Diomandé encarar en cada oportunidad. Es decir, al joven con hambre le exige correr riesgos, y al intocable le monta el partido a su medida.\nLos datos del equipo son los de un partido que debió caer de otro lado: 77 % de posesión, 25 disparos y 13 córneres frente a solo 4 tiros del Alavés. Pero el Madrid acabó quemándose, se cortó la racha de diez victorias y además perdió a Bellingham por expulsión. Cuando un equipo domina tanto y no marca, la responsabilidad es de quien reparte los puestos y los minutos.\nCONCLUSIÓN\nEspí, Güler y Diomandé entrenan, esperan y responden cuando les llaman. Eso es meritocracia. Mourinho la predica en las ruedas de prensa, pero sus alineaciones y sus cambios dicen otra cosa. Mientras Vinícius juegue por contrato y por proyecto, y no por rendimiento, cada discurso del portugués sobre el mérito sonará a excusa.\nPara equilibrar: los defensores de Mourinho dirían que venía de diez victorias seguidas, que el equipo creó ocasiones de sobra y que el error de Huijsen en el 0-1 pesó más que cualquier cambio. También dirían que apostar por una estrella con contrato largo es una decisión de proyecto legítima.",
+    "fecha": "28/11/2026",
+    "fuente": "Redacción LOBO BLANCO, con datos de LaLiga y crónicas de agencias"
+  },
+  {
     "tipo": "opinion",
     "seccion": "Real Madrid",
     "titulo": "Mi predicción para el Real Madrid-Alavés: 5-1 y a por la undécima",
@@ -81,60 +100,6 @@
     "texto": "Tras la victoria del Real Madrid por 5-1 ante el PSV en la quinta jornada de la Champions, Mourinho elogió a Jude Bellingham en rueda de prensa y lo consideró «el mejor jugador del centro del campo del mundo».\nEl técnico destacó que Bellingham cambió la dirección del partido, aunque aclaró que no lo hizo solo, y subrayó que puede jugar de diez, de ocho o con dos pivotes.\nMourinho restó mérito propio: dijo que el responsable de lo que es Jude es el propio Jude y sus compañeros. También calificó de escándalo que no estuviera entre los diez primeros del Balón de Oro. El inglés, por su parte, atribuyó su mejoría al propio Mourinho.",
     "fecha": "24/11/2026",
     "fuente": "Rueda de prensa de Mourinho tras el Real Madrid-PSV (realmadrid.com)"
-  },
-  {
-    "tipo": "opinion",
-    "seccion": "Real Madrid",
-    "titulo": "Ganar no es convencer: el Madrid vive al límite",
-    "resumen": "Nueve victorias seguidas, pero con goles encajados, remontadas y un Barça por delante. El Madrid no puede seguir dependiendo de la épica.",
-    "texto": "Nueve victorias seguidas y, aun así, la sensación de que el Madrid camina sobre el alambre. Los resultados maquillan demasiado: el equipo ha encajado en seis de esas nueve victorias, ganó 4-3 en Roma y 3-2 en Atenas, y ante el Celta volvió a empezar dormido: gol de Pablo Durán en el minuto 6.\nUn equipo con esta plantilla no puede permitirse regalar un tiempo entero: el Celta mantuvo su ventaja hasta el descanso. Mbappé, además, falló un penalti. Las remontadas son bonitas, pero repetirlas cada semana no es un plan, es una apuesta. Bellingham igualó en la segunda parte y Espí, desde el banquillo, marcó el 2-1 a cinco minutos del final.\nMientras tanto, el Barça manda con tres puntos de ventaja, y no conviene olvidar que el Madrid ya perdió en septiembre ante el Betis (0-1) y el Atlético (1-2). Dos derrotas que pesan en una liga que se decide por detalles.\nLo que viene, con PSV, Alavés, Real Sociedad, Athletic y la visita al Arsenal, no admite más excusas. No toca aplaudir la racha: toca exigir un Madrid que salga a ganar desde el minuto uno, que defienda con seriedad y que no necesite que el banquillo lo despierte.",
-    "fecha": "23/11/2026",
-    "fuente": "Redacción LOBO BLANCO"
-  },
-  {
-    "tipo": "rumor",
-    "seccion": "Real Madrid",
-    "titulo": "Endrick: lesión muscular e información sobre una oferta del Milan",
-    "resumen": "El Real Madrid confirma una lesión muscular en el abductor izquierdo de Endrick mientras la Cadena SER informa de una posible oferta del Milan.",
-    "texto": "El Real Madrid ha confirmado una lesión muscular en el abductor izquierdo de Endrick.\nDe forma paralela, según la Cadena SER, el Milan prepararía o habría planteado una oferta cercana a los 70 millones de euros para enero, una información atribuida a este medio y no un traspaso cerrado.\n¿Venderlo sería un error histórico o una oportunidad irrechazable? El futuro del futbolista queda pendiente de su evolución física y del mercado.",
-    "fecha": "23/11/2026",
-    "fuente": "Real Madrid y Cadena SER"
-  },
-  {
-    "tipo": "confirmada",
-    "seccion": "Real Madrid",
-    "titulo": "Mourinho responde a Comesaña y menciona el caso Negreira",
-    "resumen": "Mourinho replica a Santi Comesaña sobre los arbitrajes y rechaza equiparar al Real Madrid con el Barcelona por el caso Negreira.",
-    "texto": "Mourinho respondió a las declaraciones de Santi Comesaña sobre los arbitrajes con la frase: «Tiene amnesia».\nEl técnico portugués rechazó que se equipare al Real Madrid con el Barcelona en relación con el caso Negreira y lanzó un dardo directo sobre este asunto.\nMourinho no esquiva ninguna batalla. ¿Hacía falta esta respuesta?",
-    "fecha": "23/11/2026",
-    "fuente": "Rueda de prensa de Mourinho y Europa Press"
-  },
-  {
-    "tipo": "confirmada",
-    "seccion": "Real Madrid",
-    "titulo": "Mourinho confirma a Vinicius ante el PSV y le quita presión",
-    "resumen": "Mourinho confirma que Vinicius será titular ante el PSV, espera su mejor versión y le resta presión individual.",
-    "texto": "Mourinho confirmó que Vinicius jugará de titular ante el PSV: «Mañana juega y esperamos su mejor versión».\nEl entrenador defendió su potencial y su aportación colectiva, y le quitó presión señalando que no necesita ser el hombre del partido.\nAhora le toca responder sobre el césped. ¿Vuelve el mejor Vini?",
-    "fecha": "23/11/2026",
-    "fuente": "Rueda de prensa oficial del Real Madrid"
-  },
-  {
-    "tipo": "confirmada",
-    "seccion": "Real Madrid",
-    "titulo": "El Real Madrid recibe al PSV con 12 de 12 y el objetivo de evitar el playoff",
-    "resumen": "Con 12 puntos de 12 en Champions, el Real Madrid mide al PSV con la meta de ganar y evitar el playoff, según Mourinho.",
-    "texto": "El Real Madrid no quiere hacer cuentas con 12 de 12 en Champions. El PSV visita el Bernabéu y Mourinho tiene claro el objetivo: ganar y evitar el playoff.\nEl técnico advirtió además de que el PSV es mejor equipo de lo que refleja su puntuación. En Europa no hay margen para dormirse. ¿Nueva noche grande del Madrid?",
-    "fecha": "23/11/2026",
-    "fuente": "Real Madrid y rueda de prensa de Mourinho"
-  },
-  {
-    "tipo": "confirmada",
-    "seccion": "Real Madrid",
-    "titulo": "Courtois afirma querer acabar su carrera en el Real Madrid",
-    "resumen": "Tras renovar un año más, Courtois expresa su felicidad y su deseo de retirarse en el Real Madrid.",
-    "texto": "Courtois lo tiene claro: quiere acabar su carrera en el Real Madrid.\nEl guardameta belga declaró estar muy feliz tras renovar un año más y no esconde dónde quiere escribir el último capítulo de su trayectoria.\nLiderazgo, seguridad y compromiso. ¿Es ya una leyenda blanca?",
-    "fecha": "23/11/2026",
-    "fuente": "Real Madrid (rueda de prensa del 23 de noviembre)"
   },
   {
     "tipo": "confirmada",
