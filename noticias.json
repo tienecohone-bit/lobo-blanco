@@ -1,5 +1,15 @@
 [
   {
+    "tipo": "opinion",
+    "seccion": "LOBO BLANCO",
+    "titulo": "ÚLTIMA HORA: Lobo Gafao denuncia a la fortuna por acoso deportivo",
+    "resumen": "NOTICIA FICTICIA (BROMA): la Corruptos League vive horas de máxima tensión tras la jornada 14. Esta noticia se autodestruirá en 24 horas.",
+    "texto": "La Corruptos League vive horas de máxima tensión. Fuentes cercanas al quinto clasificado aseguran que Lobo Gafao ha presentado una denuncia formal contra la suerte, a la que acusa de «ensañamiento reiterado» tras alinear solo a 10 de sus 11 jugadores en la jornada 14.\nMientras tanto, Circunstancial C.D. niega cualquier trato de favor del destino: «Lo mío es mérito puro, la suerte ni la conozco», habría dicho desde la segunda posición, con 913 puntos.\nEste medio recuerda que esta noticia se autodestruirá en 24 horas. Como las alineaciones de Lobo Gafao.\nTodo lo anterior es ficticio y forma parte de una broma.",
+    "fecha": "01/12/2026",
+    "fuente": "Redacción LOBO BLANCO (noticia ficticia, broma)",
+    "dias": 1
+  },
+  {
     "tipo": "confirmada",
     "seccion": "Multimedia",
     "titulo": "Madridista forever",
